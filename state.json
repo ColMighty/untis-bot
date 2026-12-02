@@ -1,0 +1,482 @@
+{
+ "2026-12-02T07:45|29DEU4": {
+  "ende": "2026-12-02T09:15",
+  "fach": "DEU",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-02T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-02T09:30|29MAT4": {
+  "ende": "2026-12-02T11:00",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-02T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-02T11:15|29DÄNf": {
+  "ende": "2026-12-02T12:45",
+  "fach": "DÄN",
+  "fach_alt": null,
+  "raum": "G110",
+  "raum_alt": "G107",
+  "start": "2026-12-02T11:15",
+  "status": "CHANGED",
+  "text": ""
+ },
+ "2026-12-02T11:15|29SPNe": {
+  "ende": "2026-12-02T12:45",
+  "fach": "SPN",
+  "fach_alt": null,
+  "raum": "G104",
+  "raum_alt": null,
+  "start": "2026-12-02T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-02T13:00|29ENG4": {
+  "ende": "2026-12-02T14:30",
+  "fach": "ENG",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-02T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-03T07:45|29ELT4": {
+  "ende": "2026-12-03T09:15",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-03T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-03T09:30|29CHE4": {
+  "ende": "2026-12-03T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-03T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-03T09:30|CHE": {
+  "ende": "2026-12-03T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-03T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-03T11:15|29SPO4": {
+  "ende": "2026-12-03T12:45",
+  "fach": "SPO",
+  "fach_alt": null,
+  "raum": "I001",
+  "raum_alt": null,
+  "start": "2026-12-03T11:15",
+  "status": "CANCELLED",
+  "text": "ggf. Aufgaben durch Lehrkraft"
+ },
+ "2026-12-03T13:00|29RLLe": {
+  "ende": "2026-12-03T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G105",
+  "raum_alt": "G101",
+  "start": "2026-12-03T13:00",
+  "status": "CHANGED",
+  "text": ""
+ },
+ "2026-12-03T13:00|29RLLg": {
+  "ende": "2026-12-03T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G015",
+  "raum_alt": null,
+  "start": "2026-12-03T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-04T07:45|29DEU4": {
+  "ende": "2026-12-04T09:15",
+  "fach": "DEU",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-04T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-04T09:30|29PHY4": {
+  "ende": "2026-12-04T11:00",
+  "fach": "PHY",
+  "fach_alt": null,
+  "raum": "G011",
+  "raum_alt": null,
+  "start": "2026-12-04T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-04T11:15|29MAT4": {
+  "ende": "2026-12-04T12:45",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-04T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-07T07:45|29ELT4": {
+  "ende": "2026-12-07T09:15",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-07T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-07T09:30|29ELT4": {
+  "ende": "2026-12-07T11:00",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-07T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-07T11:15|29DÄNf": {
+  "ende": "2026-12-07T12:45",
+  "fach": "DÄN",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-07T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-07T11:15|29SPNe": {
+  "ende": "2026-12-07T12:45",
+  "fach": "SPN",
+  "fach_alt": null,
+  "raum": "G104",
+  "raum_alt": null,
+  "start": "2026-12-07T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-07T13:00|29GMK4": {
+  "ende": "2026-12-07T14:30",
+  "fach": "GMK",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-07T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-08T07:45|29PHY4": {
+  "ende": "2026-12-08T09:15",
+  "fach": "PHY",
+  "fach_alt": null,
+  "raum": "G011",
+  "raum_alt": null,
+  "start": "2026-12-08T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-08T09:30|29WIL4": {
+  "ende": "2026-12-08T11:00",
+  "fach": "WIL",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-08T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-08T11:15|29BIN4": {
+  "ende": "2026-12-08T12:45",
+  "fach": "BIN",
+  "fach_alt": null,
+  "raum": "G112",
+  "raum_alt": null,
+  "start": "2026-12-08T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-09T07:45|29DEU4": {
+  "ende": "2026-12-09T09:15",
+  "fach": "DEU",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-09T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-09T09:30|29MAT4": {
+  "ende": "2026-12-09T11:00",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-09T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-09T11:15|29DÄNf": {
+  "ende": "2026-12-09T12:45",
+  "fach": "DÄN",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-09T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-09T11:15|29SPNe": {
+  "ende": "2026-12-09T12:45",
+  "fach": "SPN",
+  "fach_alt": null,
+  "raum": "G104",
+  "raum_alt": null,
+  "start": "2026-12-09T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-09T13:00|29ENG4": {
+  "ende": "2026-12-09T14:30",
+  "fach": "ENG",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-09T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-10T09:30|29CHE4": {
+  "ende": "2026-12-10T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-10T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-10T09:30|CHE": {
+  "ende": "2026-12-10T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-10T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-10T11:15|29SPO4": {
+  "ende": "2026-12-10T12:45",
+  "fach": "SPO",
+  "fach_alt": null,
+  "raum": "I001",
+  "raum_alt": null,
+  "start": "2026-12-10T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-10T13:00|29RLLe": {
+  "ende": "2026-12-10T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G106",
+  "raum_alt": "G101",
+  "start": "2026-12-10T13:00",
+  "status": "CHANGED",
+  "text": ""
+ },
+ "2026-12-10T13:00|29RLLg": {
+  "ende": "2026-12-10T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G015",
+  "raum_alt": null,
+  "start": "2026-12-10T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-11T07:45|29ENG4": {
+  "ende": "2026-12-11T09:15",
+  "fach": "ENG",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-11T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-11T09:30|29PHY4": {
+  "ende": "2026-12-11T11:00",
+  "fach": "PHY",
+  "fach_alt": null,
+  "raum": "G011",
+  "raum_alt": null,
+  "start": "2026-12-11T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-11T11:15|29MAT4": {
+  "ende": "2026-12-11T12:45",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-11T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-14T07:45|29ELT4": {
+  "ende": "2026-12-14T09:15",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-14T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-14T09:30|29ELT4": {
+  "ende": "2026-12-14T11:00",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-14T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-14T11:15|29DÄNf": {
+  "ende": "2026-12-14T12:45",
+  "fach": "DÄN",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-14T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-14T11:15|29SPNe": {
+  "ende": "2026-12-14T12:45",
+  "fach": "SPN",
+  "fach_alt": null,
+  "raum": "G104",
+  "raum_alt": null,
+  "start": "2026-12-14T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-14T13:00|29GMK4": {
+  "ende": "2026-12-14T14:30",
+  "fach": "GMK",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-14T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-15T07:45|29MAT4": {
+  "ende": "2026-12-15T09:15",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-15T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-15T09:30|29WIL4": {
+  "ende": "2026-12-15T11:00",
+  "fach": "WIL",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-15T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-15T11:15|29BIN4": {
+  "ende": "2026-12-15T12:45",
+  "fach": "BIN",
+  "fach_alt": null,
+  "raum": "G112",
+  "raum_alt": null,
+  "start": "2026-12-15T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-16T07:45|29DEU4": {
+  "ende": "2026-12-16T09:15",
+  "fach": "DEU",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-16T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-16T09:30|29MAT4": {
+  "ende": "2026-12-16T11:00",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-16T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-16T11:15|29DÄNf": {
+  "ende": "2026-12-16T12:45",
+  "fach": "DÄN",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-16T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-16T11:15|29SPNe": {
+  "ende": "2026-12-16T12:45",
+  "fach": "SPN",
+  "fach_alt": null,
+  "raum": "G104",
+  "raum_alt": null,
+  "start": "2026-12-16T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-16T13:00|29ENG4": {
+  "ende": "2026-12-16T14:30",
+  "fach": "ENG",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-16T13:00",
+  "status": "REGULAR",
+  "text": ""
+ }
+}
