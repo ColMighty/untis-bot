@@ -1,0 +1,33 @@
+name: Stundenplan prüfen
+
+on:
+  schedule:
+    - cron: "*/5 4-21 * * *"   # alle 5 Min., ca. 5–23 Uhr deutscher Zeit (GitHub kann sich etwas verspäten)
+  workflow_dispatch:           # Knopf "Run workflow" zum Testen
+
+permissions:
+  contents: write
+
+concurrency:
+  group: untis-bot
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stundenplan vergleichen
+        run: python3 untis_bot.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Stand speichern
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "untis-bot"
+            git config user.email "untis-bot@users.noreply.github.com"
+            git add state.json
+            git commit -m "Stand aktualisiert"
+            git push
+          fi
