@@ -57,7 +57,7 @@ def hole_stundenplan(start, ende):
     try:
         return json.loads(_get(op, url))
     except urllib.error.HTTPError as e:
-        if e.code not in (401, 403):
+        if e.code not in (401, 403, 404):
             raise
     token = _get(op, f"{SERVER}/WebUntis/api/token/new").strip().strip('"')
     return json.loads(_get(op, url, {"Authorization": "Bearer " + token}))
