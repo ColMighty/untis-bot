@@ -1,54 +1,4 @@
 {
- "2026-12-02T07:45|29DEU4": {
-  "ende": "2026-12-02T09:15",
-  "fach": "DEU",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-02T07:45",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-02T09:30|29MAT4": {
-  "ende": "2026-12-02T11:00",
-  "fach": "MAT",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-02T09:30",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-02T11:15|29DÄNf": {
-  "ende": "2026-12-02T12:45",
-  "fach": "DÄN",
-  "fach_alt": null,
-  "raum": "G110",
-  "raum_alt": "G107",
-  "start": "2026-12-02T11:15",
-  "status": "CHANGED",
-  "text": ""
- },
- "2026-12-02T11:15|29SPNe": {
-  "ende": "2026-12-02T12:45",
-  "fach": "SPN",
-  "fach_alt": null,
-  "raum": "G104",
-  "raum_alt": null,
-  "start": "2026-12-02T11:15",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-02T13:00|29ENG4": {
-  "ende": "2026-12-02T14:30",
-  "fach": "ENG",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-02T13:00",
-  "status": "REGULAR",
-  "text": ""
- },
  "2026-12-03T07:45|29ELT4": {
   "ende": "2026-12-03T09:15",
   "fach": "ELT",
@@ -476,6 +426,66 @@
   "raum": "G107",
   "raum_alt": null,
   "start": "2026-12-16T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T07:45|29ELT4": {
+  "ende": "2026-12-17T09:15",
+  "fach": "ELT",
+  "fach_alt": null,
+  "raum": "G012",
+  "raum_alt": null,
+  "start": "2026-12-17T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T09:30|29CHE4": {
+  "ende": "2026-12-17T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-17T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T09:30|CHE": {
+  "ende": "2026-12-17T11:00",
+  "fach": "CHE",
+  "fach_alt": null,
+  "raum": "G004",
+  "raum_alt": null,
+  "start": "2026-12-17T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T11:15|29SPO4": {
+  "ende": "2026-12-17T12:45",
+  "fach": "SPO",
+  "fach_alt": null,
+  "raum": "I001",
+  "raum_alt": null,
+  "start": "2026-12-17T11:15",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T13:00|29RLLe": {
+  "ende": "2026-12-17T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G101",
+  "raum_alt": null,
+  "start": "2026-12-17T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-17T13:00|29RLLg": {
+  "ende": "2026-12-17T14:30",
+  "fach": "RLL",
+  "fach_alt": null,
+  "raum": "G015",
+  "raum_alt": null,
+  "start": "2026-12-17T13:00",
   "status": "REGULAR",
   "text": ""
  }
