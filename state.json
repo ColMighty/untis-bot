@@ -1,64 +1,4 @@
 {
- "2026-12-03T07:45|29ELT4": {
-  "ende": "2026-12-03T09:15",
-  "fach": "ELT",
-  "fach_alt": null,
-  "raum": "G012",
-  "raum_alt": null,
-  "start": "2026-12-03T07:45",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-03T09:30|29CHE4": {
-  "ende": "2026-12-03T11:00",
-  "fach": "CHE",
-  "fach_alt": null,
-  "raum": "G004",
-  "raum_alt": null,
-  "start": "2026-12-03T09:30",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-03T09:30|CHE": {
-  "ende": "2026-12-03T11:00",
-  "fach": "CHE",
-  "fach_alt": null,
-  "raum": "G004",
-  "raum_alt": null,
-  "start": "2026-12-03T09:30",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-03T11:15|29SPO4": {
-  "ende": "2026-12-03T12:45",
-  "fach": "SPO",
-  "fach_alt": null,
-  "raum": "I001",
-  "raum_alt": null,
-  "start": "2026-12-03T11:15",
-  "status": "CANCELLED",
-  "text": "ggf. Aufgaben durch Lehrkraft"
- },
- "2026-12-03T13:00|29RLLe": {
-  "ende": "2026-12-03T14:30",
-  "fach": "RLL",
-  "fach_alt": null,
-  "raum": "G105",
-  "raum_alt": "G101",
-  "start": "2026-12-03T13:00",
-  "status": "CHANGED",
-  "text": ""
- },
- "2026-12-03T13:00|29RLLg": {
-  "ende": "2026-12-03T14:30",
-  "fach": "RLL",
-  "fach_alt": null,
-  "raum": "G015",
-  "raum_alt": null,
-  "start": "2026-12-03T13:00",
-  "status": "REGULAR",
-  "text": ""
- },
  "2026-12-04T07:45|29DEU4": {
   "ende": "2026-12-04T09:15",
   "fach": "DEU",
@@ -486,6 +426,36 @@
   "raum": "G015",
   "raum_alt": null,
   "start": "2026-12-17T13:00",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-18T07:45|29DEU4": {
+  "ende": "2026-12-18T09:15",
+  "fach": "DEU",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-18T07:45",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-18T09:30|29PHY4": {
+  "ende": "2026-12-18T11:00",
+  "fach": "PHY",
+  "fach_alt": null,
+  "raum": "G011",
+  "raum_alt": null,
+  "start": "2026-12-18T09:30",
+  "status": "REGULAR",
+  "text": ""
+ },
+ "2026-12-18T11:15|29MAT4": {
+  "ende": "2026-12-18T12:45",
+  "fach": "MAT",
+  "fach_alt": null,
+  "raum": "G107",
+  "raum_alt": null,
+  "start": "2026-12-18T11:15",
   "status": "REGULAR",
   "text": ""
  }
