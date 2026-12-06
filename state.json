@@ -23,10 +23,10 @@
   "ende": "2026-12-07T12:45",
   "fach": "DÄN",
   "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
+  "raum": "G110",
+  "raum_alt": "G107",
   "start": "2026-12-07T11:15",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "text": ""
  },
  "2026-12-07T11:15|29SPNe": {
@@ -106,8 +106,8 @@
   "raum": "G107",
   "raum_alt": null,
   "start": "2026-12-09T11:15",
-  "status": "REGULAR",
-  "text": ""
+  "status": "CHANGED",
+  "text": "SGL"
  },
  "2026-12-09T11:15|29SPNe": {
   "ende": "2026-12-09T12:45",
