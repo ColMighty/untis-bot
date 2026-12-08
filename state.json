@@ -183,10 +183,10 @@
   "ende": "2026-12-14T12:45",
   "fach": "DÄN",
   "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
+  "raum": "G110",
+  "raum_alt": "G107",
   "start": "2026-12-14T11:15",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "text": ""
  },
  "2026-12-14T11:15|29SPNe": {
@@ -263,10 +263,10 @@
   "ende": "2026-12-16T12:45",
   "fach": "DÄN",
   "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
+  "raum": "G110",
+  "raum_alt": "G107",
   "start": "2026-12-16T11:15",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "text": ""
  },
  "2026-12-16T11:15|29SPNe": {
