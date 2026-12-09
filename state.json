@@ -1,34 +1,4 @@
 {
- "2026-12-08T07:45|29PHY4": {
-  "ende": "2026-12-08T09:15",
-  "fach": "PHY",
-  "fach_alt": null,
-  "raum": "G011",
-  "raum_alt": null,
-  "start": "2026-12-08T07:45",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-08T09:30|29WIL4": {
-  "ende": "2026-12-08T11:00",
-  "fach": "WIL",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-08T09:30",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-08T11:15|29BIN4": {
-  "ende": "2026-12-08T12:45",
-  "fach": "BIN",
-  "fach_alt": null,
-  "raum": "G112",
-  "raum_alt": null,
-  "start": "2026-12-08T11:15",
-  "status": "REGULAR",
-  "text": ""
- },
  "2026-12-09T07:45|29DEU4": {
   "ende": "2026-12-09T09:15",
   "fach": "DEU",
