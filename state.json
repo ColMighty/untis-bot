@@ -243,10 +243,10 @@
   "ende": "2026-12-16T12:45",
   "fach": "SPN",
   "fach_alt": null,
-  "raum": "G104",
-  "raum_alt": null,
+  "raum": "G017",
+  "raum_alt": "G104",
   "start": "2026-12-16T11:15",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "text": ""
  },
  "2026-12-16T13:00|29ENG4": {
