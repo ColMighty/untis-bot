@@ -1,34 +1,4 @@
 {
- "2026-12-11T07:45|29ENG4": {
-  "ende": "2026-12-11T09:15",
-  "fach": "ENG",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-11T07:45",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-11T09:30|29PHY4": {
-  "ende": "2026-12-11T11:00",
-  "fach": "PHY",
-  "fach_alt": null,
-  "raum": "G011",
-  "raum_alt": null,
-  "start": "2026-12-11T09:30",
-  "status": "REGULAR",
-  "text": ""
- },
- "2026-12-11T11:15|29MAT4": {
-  "ende": "2026-12-11T12:45",
-  "fach": "MAT",
-  "fach_alt": null,
-  "raum": "G107",
-  "raum_alt": null,
-  "start": "2026-12-11T11:15",
-  "status": "REGULAR",
-  "text": ""
- },
  "2026-12-14T07:45|29ELT4": {
   "ende": "2026-12-14T09:15",
   "fach": "ELT",
